@@ -1,0 +1,34 @@
+SparkVenture 🚀
+Turn Her Skills into Her Business.
+
+SparkVenture is an AI-powered women empowerment platform designed to help women transform their home-based skills into successful businesses.
+
+Many women have amazing talents such as cooking, tailoring, handicrafts, homemade products, and teaching. However, they often struggle with digital skills, product marketing, pricing, customer management, and financial tracking.
+
+SparkVenture solves these challenges through an intelligent AI-powered business assistant.
+
+✨ Key Features
+
+- **Product Agent:** Creates product descriptions, captions, and suggests suitable prices.
+- **Shop Agent:** Helps women create their own digital shops and share them through WhatsApp.
+- **Customer Agent:** Manages customers, orders, and repeat-order reminders.
+- **Discovery Agent:** Helps sellers discover potential nearby customers.
+- **Finance Agent:** Tracks sales, expenses, and profits.
+- **Growth Agent:** Provides smart business growth suggestions.
+
+🌍 Our Vision
+To empower every woman to become an independent entrepreneur by transforming her skills into sustainable income opportunities.
+
+ 💡 Our Mission
+Making business simple, accessible, and achievable for every woman through AI technology.
+
+🛠️ Technologies
+- HTML
+- CSS
+- JavaScript
+- AI-powered features
+
+**Project Name:** SparkVenture  
+**Former Name:** SHEconomy AI  
+**Category:** Women Empowerment  
+**Tagline:** Turn Her Skills into Her Business.
